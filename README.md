@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/ca_scheduler_banner.png" alt="CA_Scheduler – automatic scheduling of Continuous Assessment dates" width="100%">
+  <img src="ca_scheduler_banner.png" alt="CA_Scheduler – automatic scheduling of Continuous Assessment dates" width="100%">
 </p>
 
 <h1 align="center">📅 CA_Scheduler</h1>
@@ -49,7 +49,7 @@ predictably:
 ## ⚙️ How it works
 
 <p align="center">
-  <img src="images/ca_booking_rule.png" alt="Booking rule example: three CAs request 6 March 2023, the first two in priority order are booked" width="100%">
+  <img src="ca_booking_rule.png" alt="Booking rule example: three CAs request 6 March 2023, the first two in priority order are booked" width="100%">
 </p>
 
 1. **Read the settings** from `config.txt`: the daily limit `due`, the lecturer priority list `p_l` and the input file path `fl1`.
@@ -76,7 +76,7 @@ flowchart LR
 ### 📊 Sample output
 
 <p align="center">
-  <img src="images/ca_sample_output.png" alt="First two rows of confirmed_dates.csv, showing booked and clashing dates" width="100%">
+  <img src="ca_sample_output.png" alt="First two rows of confirmed_dates.csv, showing booked and clashing dates" width="100%">
 </p>
 
 ---
